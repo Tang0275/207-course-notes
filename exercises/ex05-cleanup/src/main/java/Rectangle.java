@@ -21,6 +21,6 @@ public class Rectangle {
     }
 
     public boolean isLargerThan(Rectangle other){
-        return area() > other.area()
+        return area() > other.area();
     }
 }
